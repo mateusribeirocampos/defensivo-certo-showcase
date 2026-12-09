@@ -12,7 +12,7 @@ against a vendor the platform doesn't control.
 
 So the platform persists a full copy of the external registry's resources
 in PostgreSQL instead. Each item gets a stable internal identifier and a
-natural key per resource type. A daily sync updates the payload without
+natural key per resource type. A weekly sync updates the payload without
 ever changing that internal identifier. Product detail pages are
 materialized and revalidated by controlled background jobs, and public
 search and content pages only ever read the local, persisted copy. A
@@ -22,7 +22,7 @@ not just a hunch that it might help.
 
 Internal URLs and references no longer depend on the vendor's naming. If
 the external source goes down temporarily, previously synced data keeps
-serving normally. What actually matters now, operationally, is the daily
+serving normally. What actually matters now, operationally, is the weekly
 sync process, its reconciliation logic, and how observable its freshness
 is, since that's the entire guarantee the system makes to its users.
 

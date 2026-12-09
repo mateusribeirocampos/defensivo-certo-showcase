@@ -5,7 +5,7 @@ platform's own internal API, built in Next.js with SSR and ISR for public
 pages. Organic acquisition depends on pages that are actually indexable,
 for products, crops, pests, active ingredients, and especially crop-by-pest
 intersections, which are the platform's main bet for programmatic SEO.
-Public pages use SSR/ISR with revalidation aligned to the daily data sync;
+Public pages use SSR/ISR with revalidation aligned to the data sync;
 authenticated areas consume the same internal API.
 
 Keeping the frontend a separate deployable means the frontend-backend

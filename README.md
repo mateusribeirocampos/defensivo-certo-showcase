@@ -5,16 +5,16 @@
 > This is a curated showcase of Defensivo Certo, a Brazilian platform for
 > looking up registered agricultural pesticides against official government
 > data, built by me. The production monorepo is private for security
-> reasons (the backend is still pre-launch), so this repo exists to share
-> architecture, decisions, and selected code with recruiters and hiring
-> teams.
+> reasons, so this repo exists to share architecture, decisions, and
+> selected code with recruiters and hiring teams. The product is live at
+> [defensivocerto.com.br](https://defensivocerto.com.br).
 
 ## What Defensivo Certo does
 
 Defensivo Certo lets Brazilian farmers, agronomists, and professionals look
 up which pesticides are registered for a given crop/pest combination, backed
 by the government's official AGROFIT registry. Data is normalized, kept
-fresh via a daily sync, and served through SEO-friendly public pages plus
+fresh via a weekly sync, and served through SEO-friendly public pages plus
 an authenticated area with search history and favorites.
 
 ## Stack
@@ -56,6 +56,5 @@ adapted to stand alone without the full project context.
 ## What's intentionally not here
 
 Infrastructure topology, exact admin/ops endpoints and their auth mechanism,
-deployment provider details, pre-launch security to-do items, and anything
-that would help map the attack surface of a system whose backend hasn't
-gone live with real user data yet.
+deployment provider details, open security to-do items, and anything that
+would help map the attack surface of a system running in production.

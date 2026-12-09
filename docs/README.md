@@ -2,7 +2,7 @@
 
 Short, sanitized summaries of real ADRs from the Defensivo Certo production
 codebase. Decisions tied to exact admin/operational endpoints, auth
-mechanisms for internal tooling, or pre-launch security gaps have been
+mechanisms for internal tooling, or open security gaps have been
 excluded. See the main [README](../README.md#whats-intentionally-not-here)
 for what's deliberately out.
 

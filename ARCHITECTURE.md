@@ -8,8 +8,7 @@ One-page overview. For the reasoning behind each decision, see
 Defensivo Certo normalizes Brazil's official pesticide registry (AGROFIT)
 into a fast, searchable, SEO-friendly public product, plus an authenticated
 area with history, favorites, and an AI assistant anchored to a single
-record (never free-form chat). Solo-built, frontend live, backend
-pre-launch.
+record (never free-form chat). Solo-built and live in production.
 
 ## Stack
 
@@ -29,7 +28,7 @@ Browser
         └── Backend API (Spring Boot, modular monolith)
               ├── PostgreSQL, the source of truth, including a persisted,
               │   stable copy of the external registry (not just a cache)
-              ├── Daily sync job: pulls from AGROFIT, reconciles by key,
+              ├── Weekly sync job: pulls from AGROFIT, reconciles by key,
               │   never changes a record's internal identity
               └── AI assistant, only on an authenticated record page,
                     context built server-side, never by the client
@@ -58,5 +57,5 @@ model declines. See [docs](./docs/README.md).
 ## What's deliberately not here
 
 Admin/operational endpoint design, exact auth mechanisms for internal
-tooling, deployment provider details, and pre-launch security to-do items.
+tooling, deployment provider details, and open security to-do items.
 See the main [README](./README.md#whats-intentionally-not-here).

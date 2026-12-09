@@ -5,16 +5,17 @@
 > Esta é uma vitrine curada do Defensivo Certo, uma plataforma brasileira
 > para consulta de defensivos agrícolas registrados com base em dados
 > oficiais do governo, construída por mim. O monorepo de produção é privado
-> por motivos de segurança (o backend ainda está pré-lançamento), então
-> este repositório existe para compartilhar arquitetura, decisões e trechos
-> de código selecionados com recrutadores e times de contratação.
+> por motivos de segurança, então este repositório existe para compartilhar
+> arquitetura, decisões e trechos de código selecionados com recrutadores e
+> times de contratação. O produto está no ar em
+> [defensivocerto.com.br](https://defensivocerto.com.br).
 
 ## O que o Defensivo Certo faz
 
 O Defensivo Certo permite que produtores rurais, agrônomos e profissionais
 consultem quais defensivos agrícolas estão registrados para uma combinação
 de cultura/praga, com base no registro oficial AGROFIT do governo. O dado é
-normalizado, mantido atualizado por um sync diário, e servido por páginas
+normalizado, mantido atualizado por um sync semanal, e servido por páginas
 públicas otimizadas para SEO além de uma área autenticada com histórico de
 busca e favoritos.
 
@@ -59,6 +60,5 @@ colar direto, adaptado pra funcionar fora do contexto completo do projeto.
 
 Topologia de infraestrutura, endpoints exatos de admin/operação e seu
 mecanismo de autenticação, detalhes de provedor de deploy, pendências de
-segurança pré-lançamento, e qualquer coisa que ajudasse a mapear a
-superfície de ataque de um sistema cujo backend ainda não foi ao ar com
-dado real de usuário.
+segurança em aberto, e qualquer coisa que ajudasse a mapear a superfície
+de ataque de um sistema em produção.
